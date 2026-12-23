@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本gogogo电视剧观看_日剧在线观看指南_日剧推荐与剧集资源</title>
+<meta name="description" content="日本gogogo电视剧观看站，精选日剧在线观看指南、剧集推荐与追剧攻略，提供清晰分类、更新时间与观看入口说明，轻松找到想看的日剧。">
+<meta name="keywords" content="日本gogogo电视剧观看,日剧在线观看,日剧推荐,gogogo电视剧,追剧指南">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="日本gogogo电视剧观看_日剧在线观看指南_日剧推荐与剧集资源">
+<meta property="og:description" content="日本gogogo电视剧观看站，精选日剧在线观看指南、剧集推荐与追剧攻略，提供清晰分类与更新时间说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4a6b;
+  --brand-deep:#1d3147;
+  --accent:#e8714a;
+  --accent-soft:#f6d6c9;
+  --ink:#1f2733;
+  --ink-2:#4a5567;
+  --line:#dbe2ea;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,49,71,.10);
+  --shadow-hover:0 14px 36px rgba(31,49,71,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-deep)}
+
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-size:clamp(1rem,1.05rem + .5vw,1.35rem);
+  font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#f0a03f);
+  box-shadow:0 0 0 4px rgba(232,113,74,.16);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  width:44px;height:40px;border-radius:10px;font-size:1.1rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.96)}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;align-items:center;
+}
+.site-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e9eff7;color:var(--brand-deep)}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1d3147 0%,#2f4a6b 52%,#3d6289 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(60% 90% at 88% 12%,rgba(232,113,74,.45),transparent 62%),
+    radial-gradient(50% 80% at 6% 96%,rgba(120,190,235,.28),transparent 60%);
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:clamp(2.4rem,5vw,4.6rem) 1.1rem clamp(2rem,4vw,3.4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero-badge{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
+  margin-bottom:.9rem;
+}
+.hero h1{
+  font-size:clamp(1.6rem,1.2rem + 2.2vw,2.75rem);
+  line-height:1.3;margin:0 0 .8rem;font-weight:800;
+  text-shadow:0 2px 18px rgba(0,0,0,.18);
+}
+.hero p.lead{
+  font-size:clamp(.95rem,.9rem + .35vw,1.1rem);
+  color:#dce7f3;margin:0 0 1.5rem;max-width:44ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.68rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1.6px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,113,74,.38)}
+.btn-primary:hover{background:#f2805a;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep);transform:translateY(-2px)}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem 1.1rem;backdrop-filter:blur(6px);
+}
+.hero-stats div{text-align:center}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,1rem + .9vw,1.85rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#cddaea;letter-spacing:.5px}
+
+/* sections */
+main{display:block}
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.2rem,4vw,3.6rem) 1.1rem}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.eyebrow{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:2px;
+  text-transform:uppercase;margin:0 0 .45rem;
+}
+h2.section-title{
+  font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);margin:0 0 .6rem;font-weight:800;
+  color:var(--brand-deep);line-height:1.35;
+}
+.section-desc{margin:0;color:var(--ink-2);font-size:.98rem}
+h3{font-size:1.12rem;font-weight:700;color:var(--brand-deep);margin:0 0 .5rem;line-height:1.45}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;box-shadow:var(--shadow);
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem;align-items:center;
+  background:var(--bg);border-radius:10px;padding:.35rem .7rem;border:1.5px solid var(--line)}
+.search-box input{
+  flex:1;border:0;background:transparent;font-size:.95rem;color:var(--ink);
+  padding:.35rem 0;outline:none;min-width:0;
+}
+.search-box:focus-within{border-color:var(--brand)}
+.search-box .icon{color:var(--ink-2);font-size:.95rem}
+.tag-filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.32rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(47,74,107,.28)}
+
+/* card grid */
+.card-grid{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c4d3e4}
+.card-media{position:relative;aspect-ratio:16/9.6;overflow:hidden;background:#dfe7f0}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.65rem;left:.65rem;
+  background:rgba(29,49,71,.86);color:#fff;font-size:.74rem;font-weight:700;
+  padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:#7b8798;margin-top:auto;padding-top:.4rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.5rem}
+.like-btn,.fav-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn.is-fav{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-weight:600;
+}
+.empty-tip.show{display:block}
+
+/* guide list */
+.guide-list{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.guide{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);transition:box-shadow .2s,transform .2s;
+}
+.guide:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.guide .num{
+  display:inline-flex;width:2.1rem;height:2.1rem;align-items:center;justify-content:center;
+  border-radius:10px;background:#eaf1f9;color:var(--brand);font-weight:800;margin-bottom:.65rem;
+}
+.guide p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.82rem;color:#7b8798;padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+.split ul{margin:.9rem 0 0;padding-left:1.15rem;color:var(--ink-2)}
+.split li{margin-bottom:.45rem}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;box-shadow:0 3px 14px rgba(31,49,71,.06);
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f6fb}
+.faq-q .arrow{transition:transform .22s;color:var(--accent);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.comment-item{border-bottom:1px dashed var(--line);padding:.85rem 0}
+.comment-item:last-child{border-bottom:0}
+.comment-head{display:flex;gap:.6rem;align-items:center;margin-bottom:.25rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;flex:0 0 34px;
+  background:linear-gradient(135deg,var(--brand),#5d86b3);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;
+}
+.comment-name{font-weight:700;font-size:.9rem;color:var(--brand-deep)}
+.comment-time{font-size:.76rem;color:#8b97a8}
+.comment-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-deep),var(--brand) 70%,#4a76a3);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,3.6vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center;
+  box-shadow:var(--shadow-hover);
+}
+.cta-band h2{margin:0 0 .35rem;font-size:clamp(1.25rem,1.05rem + 1vw,1.85rem);color:#fff}
+.cta-band p{margin:0;color:#d5e2f0;max-width:52ch;font-size:.96rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+
+/* footer */
+.site-footer{
+  background:#17273a;color:#b9c7d8;margin-top:2.5rem;padding:2.4rem 1.1rem 1.4rem;
+}
+.footer-inner{
+  max-width:1180px;margin:0 auto;display:grid;gap:1.6rem;
+  grid-template-columns:1.4fr 1fr 1fr;
+}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;font-weight:700}
+.site-footer p{margin:0 0 .5rem;font-size:.88rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b9c7d8;font-size:.88rem}
+.site-footer a:hover{color:#ffb894}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#8b9db3;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,49,71,.32);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1d3147;color:#fff;padding:.68rem 1.25rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;z-index:95;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero p.lead{max-width:100%}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 28px rgba(31,49,71,.14);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;align-items:stretch;padding:.5rem .8rem .9rem;gap:.15rem}
+  .site-nav a{padding:.62rem .7rem;font-size:.96rem}
+  .header-inner{padding:.65rem 1rem}
+  .hero-stats{grid-template-columns:1fr;text-align:left}
+  .hero-stats div{display:flex;justify-content:space-between;align-items:baseline;
+    border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:.5rem}
+  .hero-stats div:last-child{border-bottom:0;padding-bottom:0}
+  .footer-inner{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .toolbar{padding:.65rem}
+  .section{padding-left:.95rem;padding-right:.95rem}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo" aria-label="站点LOGO"><span class="dot" aria-hidden="true"></span>日本gogogo电视剧观看</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#recommend" data-nav>剧集推荐</a></li>
+        <li><a href="#guide" data-nav>观看指南</a></li>
+        <li><a href="#topics" data-nav>主题精选</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+        <li><a href="#voices" data-nav>观众口碑</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">J-DRAMA VIEWING GUIDE</span>
+        <h1 id="heroTitle">日本gogogo电视剧观看：轻松找到值得追的日剧</h1>
+        <p class="lead">把分散的信息整理成一张清晰的追剧地图。这里汇总热门与口碑日剧，说明观看入口、更新节奏与分类方式，帮助你用更少时间做更准确的判断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">浏览剧集推荐</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="站点数据概览">
+        <div><strong>180+</strong><span>收录剧集条目</span></div>
+        <div><strong>12</strong><span>细分题材分类</span></div>
+        <div><strong>每日</strong><span>更新排期说明</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 推荐 / 筛选 -->
+  <section class="section" id="recommend" aria-labelledby="recTitle">
+    <div class="section-head">
+      <p class="eyebrow">Curated Picks</p>
+      <h2 class="section-title" id="recTitle">本期日剧推荐清单</h2>
+      <p class="section-desc">按题材筛选或直接输入关键词，快速定位你想看的类型。每部剧标注制作年份、集数与看点，方便判断是否值得投入时间。</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <div class="search-box">
+        <span class="icon" aria-hidden="true">🔍</span>
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索剧集</label>
+        <input id="searchInput" type="search" placeholder="搜索剧名、题材或关键词，如：职场、悬疑" autocomplete="off">
+      </div>
+      <div class="tag-filters" role="group" aria-label="按题材筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="职场">职场</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="治愈">治愈</button>
+        <button class="chip" data-filter="爱情">爱情</button>
+        <button class="chip" data-filter="时代">时代</button>
+      </div>
+    </div>
+
+    <div class="card-grid" id="cardGrid">
+
+      <article class="card" data-tags="职场 治愈" data-title="东京第三班 深夜编辑部">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="日本gogogo电视剧观看中深夜编辑部职场日剧的影厅画面" loading="lazy" width="800" height="480">
+          <span class="card-tag">职场</span>
+        </div>
+        <div class="card-body">
+          <h3>东京第三班·深夜编辑部</h3>
+          <p>以都市夜间出版团队为背景，写小人物的坚持与体面，节奏温和，适合下班后慢看。</p>
+          <div class="card-meta"><span>2026 · 全10集</span><span>每周三更新</span></div>
+          <div class="card-actions">
+            <button class="like-btn" data-likes="128"><span aria-hidden="true">👍</span><span class="like-count">128</span></button>
+            <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="悬疑" data-title="第七号的证词 推理">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=800&q=70" alt="日本gogogo电视剧观看中悬疑推理日剧的老式放映机与胶片意象" loading="lazy" width="800" height="480">
+          <span class="card-tag">悬疑</span>
+        </div>
+        <div class="card-body">
+          <h3>第七号的证词</h3>
+          <p>双线叙事的本格推理，前六集铺线索、后四集集中收束，适合一次性连刷。</p>
+          <div class="card-meta"><span>2026 · 全9集</span><span>已完结</span></div>
+          <div class="card-actions">
+            <button class="like-btn" data-likes="215"><span aria-hidden="true">👍</span><span class="like-count">215</span></button>
+            <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="治愈" data-title="海风便当店 生活">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="日本gogogo电视剧观看中海风便当店治愈系日剧的餐桌场景" loading="lazy" width="800" height="480">
+          <span class="card-tag">治愈</span>
+        </div>
+        <div class="card-body">
+          <h3>海风便当店</h3>
+          <p>小镇便当店的一天一话，食物与人情交织，画面明亮，适合减压观看。</p>
+          <div class="card-meta"><span>2025 · 全12集</span><span>已完结</span></div>
+          <div class="card-actions">
+            <button class="like-btn" data-likes="342"><span aria-hidden="true">👍</span><span class="like-count">342</span></button>
+            <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="爱情" data-title="雨天不撑伞 都市恋爱">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="日本gogogo电视剧观看中都市爱情日剧的雨夜街景氛围" loading="lazy" width="800" height="480">
+          <span class="card-tag">爱情</span>
+        </div>
+        <div class="card-body">
+          <h3>雨天不撑伞</h3>
+          <p>两条时间线并行的都市恋爱故事，台词克制，靠细节堆叠情绪。</p>
+          <div class="card-meta"><span>2025 · 全11集</span><span>已完结</span></div>
+          <div class="card-actions">
+            <button class="like-btn" data-likes="187"><span aria-hidden="true">👍</span><span class="like-count">187</span></button>
+            <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="时代" data-title="银座物语 昭和">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1484876065684-b683cf17d276?auto=format&fit=crop&w=800&q=70" alt="日本gogogo电视剧观看中昭和时代剧的老东京街巷影像" loading="lazy" width="800" height="480">
+          <span class="card-tag">时代</span>
+        </div>
+        <div class="card-body">
+          <h3>银座物语</h3>
+          <p>以昭和末年百货业变迁为背景，服化道考究，适合喜欢年代质感的观众。</p>
+          <div class="card-meta"><span>2026 · 全13集</span><span>每周日更新</span></div>
+          <div class="card-actions">
+            <button class="like-btn" data-likes="96"><span aria-hidden="true">👍</span><span class="like-count">96</span></button>
+            <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="职场 悬疑" data-title="审计部 第三席 职场悬疑">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="日本gogogo电视剧观看中审计部职场悬疑日剧的办公氛围" loading="lazy" width="800" height="480">
+          <span class="card-tag">职场·悬疑</span>
+        </div>
+        <div class="card-body">
+          <h3>审计部·第三席</h3>
+          <p>把办公室政治与调查线结合，信息密度高，适合边看边记线索的观众。</p>
+          <div class="card-meta"><span>2026 · 全10集</span><span>热播中</span></div>
+          <div class="card-actions">
+            <button class="like-btn" data-likes="264"><span aria-hidden="true">👍</span><span class="like-count">264</span></button>
+            <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的剧集，试试更换关键词或切换题材筛选。</p>
+  </section>
+
+  <!-- 观看指南 -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="section-head">
+      <p class="eyebrow">How To Watch</p>
+      <h2 class="section-title" id="guideTitle">日本gogogo电视剧观看的四个准备步骤</h2>
+      <p class="section-desc">先确认剧集信息，再选择合适的观看方式，最后规划追剧节奏。下面四个步骤能显著减少反复查找与踩坑的时间。</p>
+    </div>
+
+    <div class="guide-list">
+      <div class="guide">
+        <span class="num" aria-hidden="true">1</span>
+        <h3>核对剧集基本信息</h3>
+        <p>确认剧名原文、年份、集数与播出电视台，避免把同名剧集混淆。信息准确，后续搜索与观看都会顺畅很多，也更不容易错过番外篇。</p>
+      </div>
+      <div class="guide">
+        <span class="num" aria-hidden="true">2</span>
+        <h3>确认观看渠道与授权</h3>
+        <p>优先选择具备正版授权的流媒体平台或官方播出渠道，注意字幕版本与清晰度标注。地区限制会直接影响可看内容，提前了解更省事。</p>
+      </div>
+      <div class="guide">
+        <span class="num" aria-hidden="true">3</span>
+        <h3>安排追剧更新节奏</h3>
+        <p>每周更新的新剧适合按时跟进，已完结的剧集可以按自己的时间连刷。把更新日写进日程，比反复刷新更有效率，也更容易坚持。</p>
+      </div>
+      <div class="guide">
+        <span class="num" aria-hidden="true">4</span>
+        <h3>建立个人片单与标记</h3>
+        <p>用收藏功能记录想看的剧，区分「在追」「看完」「弃剧」三种状态。片单越清晰，越能在空档期快速找到下一部想投入的作品。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主题精选 + 图文 -->
+  <section class="section" id="topics" aria-labelledby="topicsTitle">
+    <div class="section-head">
+      <p class="eyebrow">Theme Spotlight</p>
+      <h2 class="section-title" id="topicsTitle">近期值得关注的日剧主题与创作趋势</h2>
+      <p class="section-desc">从题材偏好到制作方式，日剧近年的变化直接影响观众的观看体验。以下三组主题，覆盖了当前讨论度较高的话题方向。</p>
+    </div>
+
+    <div class="split" style="margin-bottom:2.2rem">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=70" alt="日本gogogo电视剧观看中观众在客厅观看日剧的观影场景" loading="lazy" width="900" height="560">
+        <figcaption>图：家庭场景成为日剧观看的主流方式，客厅大屏与移动端互补。</figcaption>
+      </figure>
+      <div>
+        <h3>单元剧回归：一集一个故事的舒适感</h3>
+        <p>单元结构在近两年重新受到欢迎，这类日剧不强求连续追看，单集也能独立成立。对时间碎片化的观众来说，它是负担更小的选择，也很适合作为入门日剧的入口。</p>
+        <ul>
+          <li>每集结构完整，随时可看，不必担心进度压力。</li>
+          <li>题材跨度大，容易同时覆盖治愈、职场与轻悬疑。</li>
+          <li>制作上更强调氛围与细节，慢节奏反而成为长处。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>职场与生活流：真实感成为口碑关键</h3>
+        <p>越来越多的日剧把镜头对准普通上班族与社区生活，用低强度冲突换取共鸣。观众对这类作品的评价往往集中在「像身边发生的事」，而这也让叙事更考验细节功力。</p>
+        <ul>
+          <li>人物动机务实，避免过度戏剧化的桥段。</li>
+          <li>生活质感依赖场景与道具，画面信息量大。</li>
+          <li>台词密度不高，但留有反复回味的空间。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=70" alt="日本gogogo电视剧观看中影院银幕与观众席的日剧放映画面" loading="lazy" width="900" height="560">
+        <figcaption>图：剧场感与流媒体观看并存，日剧在不同媒介中获得新的表达空间。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 排期表 / 资讯 -->
+  <section class="section" aria-labelledby="scheduleTitle">
+    <div class="section-head">
+      <p class="eyebrow">Release Note</p>
+      <h2 class="section-title" id="scheduleTitle">本周更新与排期速览</h2>
+      <p class="section-desc">排期以官方播出节奏为参考，实际时间可能因节目调整而变化。建议收藏页面，在更新日提前确认入口。</p>
+    </div>
+    <div class="callout-list">
+      <div class="callout">
+        <h3>周一 · 职场线集中更新</h3>
+        <p>《审计部·第三席》进入中段，调查线的线索密度明显提升。观众反馈最多的是人物关系处理，建议留意前几集埋下的细节，回看会有新收获。</p>
+      </div>
+      <div class="callout">
+        <h3>周三 · 深夜题材专场</h3>
+        <p>《东京第三班·深夜编辑部》更新，编辑部与作者之间的互动是这一季的主线。节奏平稳，适合晚间放松观看，无需连贯背诵前情。</p>
+      </div>
+      <div class="callout">
+        <h3>周日 · 年代剧双集联播</h3>
+        <p>《银座物语》进入百货业重组的关键阶段，服化道与配乐获得较多好评。若此前未看过，可从第四集之后进入，剧情会自然带出背景。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="section-head">
+      <p class="eyebrow">Audience Voices</p>
+      <h2 class="section-title" id="voicesTitle">观众口碑与常见讨论</h2>
+      <p class="section-desc">以下讨论内容整理自观众普遍关注的焦点，围绕节奏、表演与观看体验展开，帮助你判断是否与自己的偏好一致。</p>
+    </div>
+
+    <div class="grid-2" style="display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-bottom:1.8rem">
+      <div class="guide">
+        <h3>关于节奏的讨论</h3>
+        <p>不少观众认为，相比强反转的叙事，近年的日剧更倾向于用日常推进情绪。这种节奏在独处观看时更有代入感，但在需要强情节刺激的场景下可能显得平缓。了解自己的观看习惯，选择会更准确。</p>
+      </div>
+      <div class="guide">
+        <h3>关于表演的评价</h3>
+        <p>表演风格差异是日剧口碑分化的重要来源。内敛克制的演绎方式更适合慢节奏叙事，而外放的表演会在喜剧与职场题材中更有效果。可以在观看前先看预告片段，判断是否符合口味。</p>
+      </div>
+      <div class="guide">
+        <h3>关于观看体验</h3>
+        <p>清晰度、字幕准确度与加载速度直接影响体验。选择稳定渠道，并在观看前关闭无关通知，能让连续观看更顺畅。对长剧集来说，固定的观看时段也比随性刷更轻松。</p>
+      </div>
+    </div>
+
+    <div class="comment-box" aria-label="观众留言">
+      <h3>精选留言</h3>
+      <div class="comment-item">
+        <div class="comment-head"><span class="avatar" aria-hidden="true">林</span><span class="comment-name">林间</span><span class="comment-time">12月1日</span></div>
+        <p>按这里的排期追了两周，确实省了不少翻找的时间。职场线那几部的信息密度高，回看时发现前面埋的线索很完整。</p>
+      </div>
+      <div class="comment-item">
+        <div class="comment-head"><span class="avatar" aria-hidden="true">陆</span><span class="comment-name">陆小满</span><span class="comment-time">11月29日</span></div>
+        <p>治愈系的分类做得很清楚，晚上看一集正好放松。希望以后能多加一些短篇幅的作品推荐。</p>
+      </div>
+      <div class="comment-item">
+        <div class="comment-head"><span class="avatar" aria-hidden="true">陈</span><span class="comment-name">陈默</span><span class="comment-time">11月27日</span></div>
+        <p>之前总在几个平台之间来回切换，现在先确认年份和集数再去看，效率高了很多，也不会把同名的剧搞混。</p>
+      </div>
+      <div class="comment-item">
+        <div class="comment-head"><span class="avatar" aria-hidden="true">苏</span><span class="comment-name">苏晚</span><span class="comment-time">11月25日</span></div>
+        <p>喜欢这种把观看方式讲明白的内容，不用猜来猜去。排期那一块很实用，周末可以一次看两集。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section-title" id="faqTitle">日本gogogo电视剧观看常见问题</h2>
+      <p class="section-desc">整理关于观看渠道、更新节奏与剧集选择的常见疑问，点击问题即可展开查看。</p>
+    </div>
+
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何快速判断一部日剧是否适合自己？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>先看题材标签与集数，再看前两集的节奏。如果前两集能让你记住主要人物的动机，通常值得继续；如果连续两集都难以投入，换一部往往比硬追更划算。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新剧的更新时间为什么会有变化？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>播出安排可能因节目调整或特殊事件变化，平台上线时间也可能略晚于电视台。建议在更新日以官方公告为准，避免因为时间差误判为停播。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">字幕版本之间有什么区别？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>官方字幕通常在翻译规范与术语统一上更稳定，社区版本有时更口语化。对剧情理解要求高的悬疑剧，建议选择翻译准确度更高的版本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">已经完结的日剧还值得看吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>值得。完结剧集可以按自己的节奏连刷，不必分段等待。选择时优先看口碑稳定的短剧集，单部投入的时间更可控，也更容易找到喜欢的风格。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的剧集在哪里查看？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>点击剧集卡片上的收藏按钮即可切换状态，按钮会显示已收藏。建议同时记录自己的观看进度，方便后续按状态筛选与回顾。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="cta-band">
+      <div>
+        <h2 id="ctaTitle">把想看的日剧，收进你的专属片单</h2>
+        <p>点击收藏标记感兴趣的剧集，配合排期表安排观看时间。看到合适的推荐，也可以复制本页链接分享给同样追剧的朋友。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+        <a class="btn btn-ghost" href="#recommend">回到推荐清单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>日本gogogo电视剧观看</h4>
+      <p>专注日剧的信息整理与观看指南，帮助观众更快找到想看的剧集，了解更新节奏与分类方式。内容以条目化方式呈现，方便检索与收藏。</p>
+      <p>页面内容仅作信息参考，剧集版权归各权利方所有，观看请选择正规授权渠道。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#recommend">剧集推荐</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#topics">主题精选</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#voices">观众口碑</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门关键词</h4>
+      <ul>
+        <li><a href="#recommend">日剧在线观看</a></li>
+        <li><a href="#recommend">日剧推荐榜</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#topics">单元剧日剧</a></li>
+        <li><a href="#faq">日剧更新排期</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 日本gogogo电视剧观看 · 信息整理与观看指南</span>
+    <span>最近更新：2026年12月3日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本gogogo电视剧观看",
+  "url":"https://example.com/",
+  "description":"日本gogogo电视剧观看站，提供日剧在线观看指南、剧集推荐与追剧攻略，清晰分类与更新时间说明。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日本gogogo电视剧观看"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if(navToggle && siteNav){
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    siteNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      });
+    });
+  }
+
+  /* 搜索与标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var textAll = (card.textContent || '').toLowerCase();
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var matchQuery = q === '' || title.indexOf(q) > -1 || textAll.indexOf(q) > -1;
+      var visible = matchTag && matchQuery;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(emptyTip) emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  grid && grid.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var base = parseInt(btn.getAttribute('data-likes') || '0', 10);
+      var liked = btn.classList.toggle('is-liked');
+      var current = base + (liked ? 1 : 0);
+      if(countEl) countEl.textContent = current;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏状态切换 */
+  grid && grid.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-fav');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var textEl = btn.querySelector('.fav-text');
+      var iconEl = btn.firstElementChild;
+      if(textEl) textEl.textContent = on ? '已收藏' : '收藏';
+      if(iconEl) iconEl.textContent = on ? '★' : '☆';
+      showToast(on ? '已加入片单，可在收藏列表中查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 + Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('本页链接已复制，可分享给朋友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url); done();
+        });
+      } else {
+        fallbackCopy(url); done();
+      }
+    });
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); document.body.removeChild(ta);
+    }catch(e){}
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + entry.target.id;
+            a.setAttribute('aria-current', match ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>

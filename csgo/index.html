@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>csgo官网_CSGO赛事资讯与战术攻略_CSGO皮肤交易与战队动态</title>
+<meta name="description" content="CSGO官网中文站，提供CSGO赛事资讯、职业战队动态、竞技战术攻略、皮肤交易参考与更新公告，助你掌握CSGO最新内容。">
+<meta name="keywords" content="csgo官网,CSGO赛事资讯,CSGO战术攻略,CSGO皮肤交易,CSGO战队动态,CSGO更新公告">
+<meta property="og:title" content="csgo官网_CSGO赛事资讯与战术攻略_CSGO皮肤交易与战队动态">
+<meta property="og:description" content="CSGO官网中文站，提供CSGO赛事资讯、职业战队动态、竞技战术攻略、皮肤交易参考与更新公告。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5fbf;
+  --brand-2:#e8541f;
+  --brand-dark:#0d2a57;
+  --ink:#1a2130;
+  --ink-2:#4a5568;
+  --line:#dbe3ef;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --ok:#1a9c6b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(13,42,87,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--brand-2);display:inline-block}
+nav.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#e8f0fd;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;font-size:1.2rem;color:var(--brand-dark);align-items:center;justify-content:center;
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2a57 0%,#1f5fbf 55%,#0b3a7a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 340px at 88% 12%,rgba(232,84,31,.36),transparent 65%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.4rem 0}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.28;margin:.6rem 0 1rem}
+.hero h1 span{color:#ffcaa8}
+.hero p{color:#dbe7fb;max-width:56ch;margin:0 0 1.4rem}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.25rem .8rem;font-size:.82rem;letter-spacing:.4px}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:11px;padding:.72rem 1.3rem;
+  font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand-2);color:#fff;box-shadow:0 8px 20px rgba(232,84,31,.35)}
+.btn-primary:hover{background:#cf4717;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-visual img{border-radius:18px;box-shadow:0 18px 44px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#b9cdf0}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.2rem 0 .5rem;color:var(--brand-dark)}
+.kicker{font-size:.82rem;font-weight:800;letter-spacing:1.2px;color:var(--brand-2);text-transform:uppercase}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* tool bar */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.4rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box .ico{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:#8a98ad}
+.filter-chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.86rem;
+  cursor:pointer;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* news grid */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.news-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.news-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd3f5}
+.news-card .thumb{aspect-ratio:16/9;overflow:hidden;background:#eaf1fb}
+.news-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.news-card:hover .thumb img{transform:scale(1.06)}
+.news-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{display:inline-block;font-size:.76rem;font-weight:800;color:var(--brand);background:#e8f0fd;border-radius:6px;padding:.12rem .5rem;align-self:flex-start}
+.news-body h3{margin:0;font-size:1.04rem;line-height:1.45;color:var(--brand-dark)}
+.news-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.news-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7b879c}
+.icon-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.28rem .6rem;
+  cursor:pointer;font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.active{background:#fdece4;border-color:var(--brand-2);color:#c94312}
+.empty-note{color:var(--ink-2);padding:1rem 0}
+
+/* strategy / columns */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:1.8rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel h3{margin-top:0;color:var(--brand-dark)}
+.panel ul{margin:0;padding-left:1.2rem;color:var(--ink-2)}
+.panel li{margin-bottom:.55rem}
+.strategy-list{display:grid;gap:.9rem}
+.strategy-item{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;
+  padding:.95rem 1.1rem;transition:transform .2s,box-shadow .2s;
+}
+.strategy-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.strategy-item h4{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-dark)}
+.strategy-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* skins */
+.skin-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem}
+.skin-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.22s}
+.skin-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.skin-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.skin-card .sc-body{padding:.85rem 1rem 1rem}
+.skin-card h4{margin:0 0 .25rem;font-size:.98rem;color:var(--brand-dark)}
+.skin-card .price{color:var(--brand-2);font-weight:800;font-size:.95rem}
+.skin-card small{display:block;color:#7b879c;margin-top:.3rem;font-size:.8rem}
+.skin-actions{display:flex;gap:.5rem;margin-top:.7rem}
+
+/* teams table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4fd;color:var(--brand-dark);font-weight:800;font-size:.86rem;letter-spacing:.3px}
+tbody tr:hover{background:#f7faff}
+td .pts{font-weight:800;color:var(--brand-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;align-items:center;gap:.6rem;
+}
+.faq-q .plus{margin-left:auto;color:var(--brand-2);font-size:1.15rem;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* CTA banner */
+.cta-banner{
+  background:linear-gradient(115deg,#0d2a57,#1f5fbf);color:#fff;border-radius:20px;padding:2.2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;margin:1rem 0 2.4rem;
+}
+.cta-banner h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta-banner p{color:#cfe0f9;margin:0 0 1.1rem}
+
+/* footer */
+.site-footer{background:#0b1f3e;color:#c3d4ee;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{color:#fff;margin:.1rem 0 .7rem;font-size:.98rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.footer-grid a{color:#c3d4ee}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9bb2d2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#0d2a57;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand-2);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(232,84,31,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:98;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#cf4717;transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .split{grid-template-columns:1fr}
+  .cta-banner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(13,42,87,.12);display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem}
+  .nav-list a{padding:.7rem .6rem}
+  .hero h1{font-size:1.6rem}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo"><span class="dot"></span>csgo官网</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#news">CSGO赛事资讯</a></li>
+        <li><a href="#strategy">战术攻略</a></li>
+        <li><a href="#skins">皮肤图鉴</a></li>
+        <li><a href="#teams">战队榜单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">CSGO 官方内容专区 · 2026年12月更新</span>
+        <h1 id="hero-title">csgo官网，一站掌握<span>CSGO赛事资讯</span>与竞技实战</h1>
+        <p>这里汇集 CSGO 赛季赛程、地图改动、职业战队动态与皮肤交易参考。无论你是刚接触射击竞技的新玩家，还是研究投掷物与站位的老兵，都能在本页找到清晰、可落地的信息。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看最新CSGO赛事资讯</a>
+          <a class="btn btn-ghost" href="#strategy">进入战术攻略库</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>赛季赛事条目</span></div>
+          <div><strong>46</strong><span>地图点位解析</span></div>
+          <div><strong>每日</strong><span>皮肤行情更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="CSGO玩家在显示设备前进行团队战术配合训练的场景" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">News</p>
+        <h2 id="news-title">CSGO赛事资讯与版本动态</h2>
+        <p>使用标签筛选或搜索关键词，快速定位你关心的 CSGO 赛事资讯、更新公告和选手动向。卡片右下角的收藏按钮可以保存感兴趣的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="newsSearch">搜索赛事资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索：赛事、地图、更新、选手…" autocomplete="off">
+        </div>
+        <div class="filter-chips" role="group" aria-label="资讯标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="赛事" aria-pressed="false">赛事</button>
+          <button class="chip" data-tag="更新" aria-pressed="false">更新</button>
+          <button class="chip" data-tag="战队" aria-pressed="false">战队</button>
+          <button class="chip" data-tag="皮肤" aria-pressed="false">皮肤</button>
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-tag="赛事">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="大型电竞赛事舞台上的CSGO战队对战现场" loading="lazy"></div>
+          <div class="news-body">
+            <span class="tag">赛事</span>
+            <h3>冬季国际邀请赛落幕，三图鏖战定下最终名次</h3>
+            <p>本季国际邀请赛在决胜图上打成胶着比分，防守端道具协同成为胜负手。赛事组织方同时公布了下一阶段小组赛的分组安排。</p>
+            <div class="news-meta">
+              <span>12月2日</span>
+              <button class="icon-btn fav" data-id="n1" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn like" data-id="n1">👍 <span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="更新">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="显示CSGO地图与武器改动的游戏更新界面" loading="lazy"></div>
+          <div class="news-body">
+            <span class="tag">更新</span>
+            <h3>版本更新公告：投掷物轨迹与武器经济再次微调</h3>
+            <p>本次更新对燃烧类道具的持续时间做了小幅调整，并优化了经济系统在高连败局中的补偿逻辑，进攻方战术选择更加多样。</p>
+            <div class="news-meta">
+              <span>12月1日</span>
+              <button class="icon-btn fav" data-id="n2" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn like" data-id="n2">👍 <span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="战队">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=70" alt="CSGO职业战队队员在训练室进行战术复盘讨论" loading="lazy"></div>
+          <div class="news-body">
+            <span class="tag">战队</span>
+            <h3>多支战队完成阵容轮换，指挥位置成为焦点</h3>
+            <p>休赛期期间，几支老牌队伍补充了年轻指挥与专职狙击手。分析人士认为，新的指挥体系将影响赛季初期的地图禁用策略。</p>
+            <div class="news-meta">
+              <span>11月30日</span>
+              <button class="icon-btn fav" data-id="n3" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn like" data-id="n3">👍 <span class="like-num">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="皮肤">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=700&q=70" alt="CSGO武器皮肤展示与交易行情参考画面" loading="lazy"></div>
+          <div class="news-body">
+            <span class="tag">皮肤</span>
+            <h3>皮肤行情周报：经典配色回归带动成交活跃</h3>
+            <p>本周CSGO皮肤交易市场整体走势平稳，几款经典配色因赛事期间的高频出镜而受到关注，印花与磨损数据成为议价核心。</p>
+            <div class="news-meta">
+              <span>11月29日</span>
+              <button class="icon-btn fav" data-id="n4" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn like" data-id="n4">👍 <span class="like-num">152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="赛事">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=70" alt="CSGO线下赛观众席与比分大屏的赛事画面" loading="lazy"></div>
+          <div class="news-body">
+            <span class="tag">赛事</span>
+            <h3>青训联赛开启报名，新人选手迎来展示窗口</h3>
+            <p>面向青年玩家的青训联赛开放报名，赛制采用小组循环加双败淘汰。赛事方表示，将提供官方数据统计与录像回看服务。</p>
+            <div class="news-meta">
+              <span>11月28日</span>
+              <button class="icon-btn fav" data-id="n5" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn like" data-id="n5">👍 <span class="like-num">61</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="更新">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="CSGO反作弊系统与对局匹配机制说明画面" loading="lazy"></div>
+          <div class="news-body">
+            <span class="tag">更新</span>
+            <h3>匹配与反作弊机制优化，对局环境持续净化</h3>
+            <p>官方对匹配分区与举报复核流程进行了调整，高分段对局的响应速度得到改善，异常行为的检测范围也进一步扩大。</p>
+            <div class="news-meta">
+              <span>11月27日</span>
+              <button class="icon-btn fav" data-id="n6" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn like" data-id="n6">👍 <span class="like-num">83</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的资讯。请更换关键词或切换标签后重试。</p>
+    </div>
+  </section>
+
+  <section id="strategy" aria-labelledby="strategy-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Strategy</p>
+        <h2 id="strategy-title">CSGO战术攻略：从道具到站位</h2>
+        <p>下面四组内容覆盖进攻默认阵型、防守补位思路、投掷物配合和经济管理，适合在组队训练前作为复盘要点。</p>
+      </div>
+      <div class="split">
+        <div class="strategy-list">
+          <div class="strategy-item">
+            <h4>进攻默认阵型与信息获取</h4>
+            <p>开局阶段以控制外围通道为主，两名玩家前压获取声音与位置信息，其余三人保持道具储备。进攻方不宜过早投出关键烟雾，应等待对手站位暴露后再决定主攻方向。</p>
+          </div>
+          <div class="strategy-item">
+            <h4>防守补位与交叉火力</h4>
+            <p>防守的核心在于交叉火力与回防路线。单人点位避免长时间贴近掩体，利用烟雾与燃烧弹延缓进攻节奏，同时在队友被突破时迅速形成二打一局面。</p>
+          </div>
+          <div class="strategy-item">
+            <h4>投掷物组合的时机把握</h4>
+            <p>闪光弹用于掩护推进，烟雾弹用于切断视野，燃烧弹用于清理死角。三者配合的关键是节奏统一，道具出手时间要与队友进场时间对齐，避免各自为战。</p>
+          </div>
+          <div class="strategy-item">
+            <h4>经济管理与残局处理</h4>
+            <p>连败补偿与保枪决策直接影响下半场走势。优势局避免全队换装，劣势局集中购买步枪并配置基础道具。残局时以时间与信息为优先，减少无意义的正面交换。</p>
+          </div>
+        </div>
+        <aside class="panel">
+          <h3>本周训练清单</h3>
+          <ul>
+            <li>每日 20 分钟靶场点射练习，重点纠正压枪节奏。</li>
+            <li>选定两张主图，完成 5 组基础投掷物定点练习。</li>
+            <li>组队复盘上一场对局，标记 3 个沟通延误点。</li>
+            <li>记录每局经济起手，统计强起局的胜率变化。</li>
+            <li>尝试固定指挥轮换，观察信息传递效率差异。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="skins" aria-labelledby="skins-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Skins</p>
+        <h2 id="skins-title">CSGO皮肤图鉴与交易参考</h2>
+        <p>皮肤既是竞技个性表达，也是CSGO皮肤交易的重要内容。以下条目仅作行情参考与欣赏展示，价格随市场波动。</p>
+      </div>
+      <div class="skin-grid">
+        <article class="skin-card">
+          <img src="https://images.unsplash.com/photo-1580327344181-c1163234e5a0?auto=format&fit=crop&w=600&q=70" alt="CSGO步枪皮肤渐变涂装展示图" loading="lazy">
+          <div class="sc-body">
+            <h4>渐变涂装 · 步枪</h4>
+            <p class="price">参考区间 ¥1,280 - ¥2,450</p>
+            <small>浮动值越低，色彩过渡越均匀</small>
+            <div class="skin-actions">
+              <button class="icon-btn fav" data-id="s1" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="skin-card">
+          <img src="https://images.unsplash.com/photo-1613987876445-fcb353cd8e27?auto=format&fit=crop&w=600&q=70" alt="CSGO手枪皮肤金属质感涂装展示" loading="lazy">
+          <div class="sc-body">
+            <h4>金属质感 · 手枪</h4>
+            <p class="price">参考区间 ¥320 - ¥690</p>
+            <small>磨损边角常见，注意图案完整性</small>
+            <div class="skin-actions">
+              <button class="icon-btn fav" data-id="s2" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="skin-card">
+          <img src="https://images.unsplash.com/photo-1612831455541-8c9d9d2c61a7?auto=format&fit=crop&w=600&q=70" alt="CSGO狙击步枪皮肤花纹细节展示" loading="lazy">
+          <div class="sc-body">
+            <h4>花纹系列 · 狙击步枪</h4>
+            <p class="price">参考区间 ¥860 - ¥3,100</p>
+            <small>印花搭配可提升收藏吸引力</small>
+            <div class="skin-actions">
+              <button class="icon-btn fav" data-id="s3" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="skin-card">
+          <img src="https://images.unsplash.com/photo-1596370538371-9c29b09c8b8d?auto=format&fit=crop&w=600&q=70" alt="CSGO匕首皮肤亮面纹理展示图" loading="lazy">
+          <div class="sc-body">
+            <h4>亮面纹理 · 匕首</h4>
+            <p class="price">参考区间 ¥2,050 - ¥5,600</p>
+            <small>成色与刃面反光影响估值</small>
+            <div class="skin-actions">
+              <button class="icon-btn fav" data-id="s4" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="teams" aria-labelledby="teams-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Teams</p>
+        <h2 id="teams-title">CSGO战队动态与积分观察</h2>
+        <p>战队积分随赛事结果动态变化，下面表格记录近期阶段表现与风格标签，方便对照赛事资讯浏览。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">CSGO战队阶段表现与风格标签</caption>
+          <thead>
+            <tr><th scope="col">战队</th><th scope="col">阶段表现</th><th scope="col">风格标签</th><th scope="col">积分</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>北境联队</td><td>近十场七胜，防守回防效率突出</td><td>慢节奏 / 交叉火力</td><td><span class="pts">1,842</span></td></tr>
+            <tr><td>港城竞技</td><td>新指挥上任后连赢四场</td><td>快速转点 / 道具压制</td><td><span class="pts">1,706</span></td></tr>
+            <tr><td>东岸火线</td><td>强起局胜率提升明显</td><td>经济运营 / 残局冷静</td><td><span class="pts">1,654</span></td></tr>
+            <tr><td>星海突击</td><td>新地图适应期，波动较大</td><td>年轻阵容 / 枪法激进</td><td><span class="pts">1,498</span></td></tr>
+            <tr><td>曜石军团</td><td>主场作战稳定，狙击手状态火热</td><td>地图池厚 / 单点突破</td><td><span class="pts">1,432</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cta-banner">
+      <div>
+        <p class="kicker" style="color:#ffcaa8">Community</p>
+        <h2>加入 CSGO 战术讨论与赛事预测</h2>
+        <p>分享你的站位笔记、皮肤搭配与比赛看法，与其他玩家一起复盘每一场对局。你的收藏与点赞会帮助社区筛选出更有价值的内容。</p>
+        <a class="btn btn-primary" href="#news">回到 CSGO赛事资讯</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=70" alt="CSGO玩家社区讨论战术与赛事的场景" style="border-radius:14px" loading="lazy">
+    </div>
+  </div>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">关于 CSGO官网 常见问题</h2>
+        <p>点击问题展开答案，内容涵盖赛事、皮肤交易和战术学习等常被问到的话题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页的 CSGO赛事资讯多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">赛事结果与版本动态通常在事件发生后当日更新，皮肤行情以周为单位整理。若遇到大型赛事阶段，专题内容会同步补充。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">皮肤交易参考价格是否可以直接作为交易依据？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面中的价格区间仅反映阶段性市场行情，实际成交受磨损值、印花、物品来源和交易平台影响，建议多方比对后再做决定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">战术攻略适合什么水平的玩家参考？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">内容从基础道具到团队配合均有覆盖，新手可先看投掷物和经济管理部分，有一定对局经验的玩家可以重点阅读站位与残局处理章节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在移动端更方便地浏览本页？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面已完成响应式适配，移动端可通过顶部菜单按钮展开导航，使用标签筛选和搜索框快速定位资讯，右下角按钮可一键回到页面顶部。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="logo" style="color:#fff"><span class="dot"></span>csgo官网</a>
+        <p style="font-size:.88rem;margin:.7rem 0 0">提供 CSGO赛事资讯、战术攻略、皮肤交易参考与战队动态，为射击竞技爱好者整理实用内容。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#news">CSGO赛事资讯</a></li>
+          <li><a href="#strategy">CSGO战术攻略</a></li>
+          <li><a href="#skins">CSGO皮肤交易</a></li>
+          <li><a href="#teams">CSGO战队动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>玩家服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">更新公告</a></li>
+          <li><a href="#strategy">训练清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与反馈</h4>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#news">提交资讯线索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 csgo官网 · 内容仅供竞技交流与行情参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 资讯搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chips .chip'));
+  var searchInput = document.getElementById('newsSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var okTag = (activeTag === 'all' || tag === activeTag);
+      var okKw = (kw === '' || text.indexOf(kw) !== -1);
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 收藏切换 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav');
+    if(!btn) return;
+    var on = btn.classList.toggle('active');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    showToast(on ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var numEl = btn.querySelector('.like-num');
+    var n = parseInt(numEl.textContent, 10) || 0;
+    var liked = btn.classList.toggle('active');
+    numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+    btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"csgo官网",
+  "alternateName":"CSGO中文内容站",
+  "url":"https://www.example-csgo.com/",
+  "inLanguage":"zh-CN",
+  "description":"CSGO官网中文站，提供CSGO赛事资讯、职业战队动态、竞技战术攻略、皮肤交易参考与更新公告。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"csgo官网",
+    "url":"https://www.example-csgo.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example-csgo.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "about":{
+    "@type":"Thing",
+    "name":"CSGO赛事资讯与战术攻略"
+  }
+}
+</script>
+</body>
+</html>

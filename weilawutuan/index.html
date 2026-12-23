@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>维拉舞团在线_线上舞蹈课程_维拉舞团直播教学</title>
+<meta name="description" content="维拉舞团在线提供线上舞蹈课程与直播教学，涵盖维拉舞团古典舞、民族舞、现代舞、少儿启蒙与中国舞考级，随时随地跟着维拉舞团在线学舞。">
+<meta name="keywords" content="维拉舞团在线,线上舞蹈课程,维拉舞团直播教学,古典舞在线课">
+<meta name="robots" content="index,follow">
+<meta name="author" content="维拉舞团在线">
+<meta property="og:type" content="website">
+<meta property="og:title" content="维拉舞团在线_线上舞蹈课程_维拉舞团直播教学">
+<meta property="og:description" content="维拉舞团在线是面向全国舞蹈爱好者的线上舞蹈学习平台，提供直播课、录播课程、舞蹈考级与中国舞巡礼。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6c2bd9;
+  --brand-2:#9a4dff;
+  --brand-deep:#2d1a54;
+  --accent:#ff7a59;
+  --ink:#1f1b2e;
+  --ink-2:#4b4560;
+  --line:#e4dff0;
+  --bg:#f7f4fd;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:18px;
+  --shadow:0 10px 34px rgba(45,26,84,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,244,253,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:var(--brand-deep);
+}
+.logo-mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(108,43,217,.35);
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .82rem;border-radius:10px;
+  font-size:.94rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.nav a:hover{background:#efe8fd;color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  margin-left:auto;display:none;
+  width:44px;height:44px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;color:var(--brand);
+  font-size:1.2rem;line-height:1;
+}
+.header-cta{
+  padding:.55rem 1.1rem;border-radius:999px;background:var(--brand);color:#fff;
+  font-weight:700;font-size:.92rem;white-space:nowrap;transition:.2s;
+}
+.header-cta:hover{background:var(--brand-deep)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(154,77,255,.20),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(255,122,89,.16),transparent 60%),
+    linear-gradient(180deg,#fbf9ff,#f2ecfd);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand);
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,2.95rem);line-height:1.25;margin:1rem 0 .9rem;
+  letter-spacing:-.5px;color:var(--brand-deep);
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(108,43,217,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.42rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:24px;box-shadow:0 22px 50px rgba(45,26,84,.20);
+  aspect-ratio:4/3.1;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:16px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+  border:1px solid var(--line);
+}
+.hero-badge b{color:var(--brand);font-size:1.05rem}
+.hero-badge small{color:var(--ink-2);font-size:.78rem;display:block}
+.live-dot{width:11px;height:11px;border-radius:50%;background:#ff3b5c;box-shadow:0 0 0 4px rgba(255,59,92,.18);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,59,92,0)}}
+
+/* ---------- section shell ---------- */
+section{padding:3.4rem 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.45rem;
+}
+.sec-head h2{font-size:clamp(1.42rem,3vw,2rem);margin:.2rem 0 .7rem;color:var(--brand-deep);line-height:1.32}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+
+/* ---------- filter + courses ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.48rem 1.05rem;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(108,43,217,.24)}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:0 2px 10px rgba(45,26,84,.05);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d6c7f5}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#efe8fd}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(31,27,46,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.89rem;color:var(--ink-2)}
+.card-meta{display:flex;gap:.9rem;font-size:.8rem;color:#7a7391;margin-top:auto;padding-top:.5rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.6rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.34rem .78rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:#f6f1ff}
+.icon-btn.liked{border-color:#ff7a59;color:#ff4d21;background:#fff1ec}
+.icon-btn.saved{border-color:var(--brand);color:var(--brand);background:#f2ebff}
+.empty-tip{display:none;text-align:center;color:var(--ink-2);padding:2.4rem 1rem;font-size:.95rem}
+
+/* ---------- teachers ---------- */
+.teachers{background:linear-gradient(180deg,#ffffff,#f4eeff)}
+.teacher-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.3rem}
+.teacher{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;text-align:center;transition:.25s;
+}
+.teacher:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.teacher img{
+  width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid #efe8fd;
+}
+.teacher h3{margin:0 0 .2rem;font-size:1.06rem;color:var(--brand-deep)}
+.teacher .role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.55rem}
+.teacher p{font-size:.87rem;color:var(--ink-2);margin:0 0 .9rem}
+
+/* ---------- schedule ---------- */
+.schedule-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.9rem}
+caption{text-align:left;padding:1rem 1.1rem;font-weight:700;color:var(--ink-2);font-size:.88rem}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#f6f1ff;color:var(--brand-deep);font-weight:800;font-size:.86rem;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fbf9ff}
+.badge-live{display:inline-block;background:#ffe9ee;color:#d81e46;font-size:.74rem;font-weight:800;padding:.15rem .55rem;border-radius:999px}
+.badge-reg{display:inline-block;background:#e9f7f0;color:var(--ok);font-size:.74rem;font-weight:800;padding:.15rem .55rem;border-radius:999px}
+
+/* ---------- story / two column ---------- */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.story img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.story ul{padding-left:1.15rem;margin:1rem 0 0;color:var(--ink-2);font-size:.93rem}
+.story li{margin-bottom:.5rem}
+
+/* ---------- steps ---------- */
+.steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.2rem;position:relative;
+  transition:.25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step b{
+  display:grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;margin-bottom:.75rem;font-size:.95rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- faq ---------- */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-weight:700;font-size:.96rem;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#faf7ff}
+.faq-q i{font-style:normal;color:var(--brand);transition:.25s;font-size:1.1rem}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.9rem}
+.faq-item.open .faq-a{display:block;animation:fade .28s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ---------- subscribe strip ---------- */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-deep),#4a2a8f 55%,var(--brand));
+  border-radius:26px;padding:2.4rem 1.6rem;color:#fff;text-align:center;
+  box-shadow:0 20px 46px rgba(45,26,84,.28);
+}
+.subscribe h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.8vw,1.85rem)}
+.subscribe p{margin:0 auto 1.3rem;max-width:38rem;color:rgba(255,255,255,.86);font-size:.94rem}
+.search-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.search-form input{
+  flex:1 1 16rem;max-width:26rem;padding:.8rem 1.1rem;border-radius:999px;border:none;
+  font-size:.94rem;color:var(--ink);background:#fff;
+}
+.search-form input::placeholder{color:#9a94ad}
+.search-form button{
+  padding:.8rem 1.5rem;border-radius:999px;border:none;background:var(--accent);color:#fff;
+  font-weight:800;cursor:pointer;transition:.2s;
+}
+.search-form button:hover{background:#ff5b34;transform:translateY(-2px)}
+.search-result{margin-top:.9rem;font-size:.88rem;color:#ffe6de;min-height:1.4em}
+
+/* ---------- toast + backtop ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:0 12px 30px rgba(45,26,84,.32);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(108,43,217,.4);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#241640;color:rgba(255,255,255,.78);padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .85rem}
+.site-footer p{font-size:.86rem;margin:0 0 .6rem;line-height:1.8}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.86rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-brand{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.06rem;margin-bottom:.8rem}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.8rem;text-align:center;color:rgba(255,255,255,.55);
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .story{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav a{padding:.5rem .6rem;font-size:.88rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:0 14px 30px rgba(45,26,84,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .8rem;font-size:.96rem}
+  .header-cta{display:none}
+  .hero{padding:2.2rem 0 2.4rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.2rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:6px;bottom:10px;padding:.55rem .8rem;font-size:.85rem}
+  .to-top{right:.8rem;bottom:.8rem}
+}
+@media (max-width:420px){
+  .grid-cards{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="维拉舞团在线 首页">
+      <span class="logo-mark" aria-hidden="true">维</span>
+      维拉舞团在线
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#courses">在线课程</a></li>
+        <li><a href="#teachers">导师团队</a></li>
+        <li><a href="#schedule">直播排期</a></li>
+        <li><a href="#story">舞团故事</a></li>
+        <li><a href="#guide">学习路径</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#subscribe">预约试听</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="live-dot" aria-hidden="true"></span> 每晚 20:00 直播间同步开课</span>
+        <h1 id="heroTitle">维拉舞团在线：把专业舞台的<em>线上舞蹈课</em>搬进你的客厅</h1>
+        <p class="lead">维拉舞团在线是维拉舞团官方打造的线上舞蹈教学平台。从零基础体态训练到中国舞考级，从古典舞身韵到现代舞即兴，每周四十余节直播与录播课程，让喜欢舞蹈的人在任意时间、任意地点，都能跟着专业导师完成一次完整的练习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看在线课程</a>
+          <a class="btn btn-ghost" href="#schedule">今日直播排期</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6.8万+</strong><span>在线学习学员</span></div>
+          <div><strong>420+</strong><span>累计上线课时</span></div>
+          <div><strong>18位</strong><span>驻场专业导师</span></div>
+          <div><strong>4.9</strong><span>学员课程满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=900&q=70" alt="维拉舞团在线直播间内，舞蹈导师带领学员进行古典舞身韵训练" width="900" height="700" loading="eager" decoding="async">
+        <div class="hero-badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span><b>直播中</b><small>古典舞身韵 · 导师苏韵</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" aria-labelledby="coursesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Online Classes</span>
+        <h2 id="coursesTitle">维拉舞团在线课程一览</h2>
+        <p>课程按舞种与难度分层设计，每一门都配有直播讲解、动作分解录播与课后作业点评。点击标签可筛选你关心的方向，收藏喜欢的课程方便下次继续。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="课程方向筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-filter="classical" aria-pressed="false">古典舞</button>
+        <button class="chip" data-filter="folk" aria-pressed="false">民族舞</button>
+        <button class="chip" data-filter="modern" aria-pressed="false">现代舞</button>
+        <button class="chip" data-filter="kids" aria-pressed="false">少儿启蒙</button>
+        <button class="chip" data-filter="exam" aria-pressed="false">考级专项</button>
+      </div>
+
+      <div class="grid-cards" id="courseGrid">
+
+        <article class="card" data-cat="classical">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=800&q=70" alt="维拉舞团在线古典舞身韵课程的教学画面，导师示范提沉动作" width="800" height="500" loading="lazy" decoding="async">
+            <span class="card-tag">古典舞</span>
+          </div>
+          <div class="card-body">
+            <h3>古典舞身韵基础十二讲</h3>
+            <p>从提、沉、冲、靠四个基本元素入手，逐步建立气息与身体的联动感，适合零基础学员作为第一门线上舞蹈课。</p>
+            <div class="card-meta"><span>12课时</span><span>初级</span><span>录播+直播</span></div>
+            <div class="card-actions">
+              <button class="icon-btn js-like" data-count="1286" aria-pressed="false">♡ <span>1286</span></button>
+              <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="folk">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="维拉舞团在线民族舞课程的练习现场，学员练习蒙族舞蹈基本步" width="800" height="500" loading="lazy" decoding="async">
+            <span class="card-tag">民族舞</span>
+          </div>
+          <div class="card-body">
+            <h3>中国民族舞基本动律</h3>
+            <p>维吾尔族、蒙古族、藏族与傣族四种风格的动律对比训练，导师会拆解每个动作的重心来源与呼吸节奏。</p>
+            <div class="card-meta"><span>16课时</span><span>初级</span><span>录播</span></div>
+            <div class="card-actions">
+              <button class="icon-btn js-like" data-count="964" aria-pressed="false">♡ <span>964</span></button>
+              <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="modern">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="维拉舞团在线现代舞即兴课程的录制现场，舞者在地面完成收缩延展" width="800" height="500" loading="lazy" decoding="async">
+            <span class="card-tag">现代舞</span>
+          </div>
+          <div class="card-body">
+            <h3>现代舞即兴与身体觉察</h3>
+            <p>通过滚地、收缩、延展等基础技术，帮助学员摆脱对动作模板的依赖，在自由的移动中找到属于自己的表达方式。</p>
+            <div class="card-meta"><span>10课时</span><span>中级</span><span>直播</span></div>
+            <div class="card-actions">
+              <button class="icon-btn js-like" data-count="712" aria-pressed="false">♡ <span>712</span></button>
+              <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kids">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="维拉舞团在线少儿启蒙课程，老师带小朋友做节奏律动小游戏" width="800" height="500" loading="lazy" decoding="async">
+            <span class="card-tag">少儿启蒙</span>
+          </div>
+          <div class="card-body">
+            <h3>4—7岁少儿舞蹈启蒙</h3>
+            <p>以音乐节奏、空间感知与模仿游戏为主线，家长可陪同参与，每节课后提供五分钟亲子练习清单。</p>
+            <div class="card-meta"><span>14课时</span><span>启蒙</span><span>录播</span></div>
+            <div class="card-actions">
+              <button class="icon-btn js-like" data-count="1538" aria-pressed="false">♡ <span>1538</span></button>
+              <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="exam">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=800&q=70" alt="维拉舞团在线中国舞考级专项班，导师纠正学员的脚背与手位" width="800" height="500" loading="lazy" decoding="async">
+            <span class="card-tag">考级专项</span>
+          </div>
+          <div class="card-body">
+            <h3>中国舞考级组合精讲</h3>
+            <p>逐条拆解考级组合的规格要求，标注扣分细节，学员按课时提交练习视频，导师会在直播中逐一点评。</p>
+            <div class="card-meta"><span>18课时</span><span>中高级</span><span>直播+点评</span></div>
+            <div class="card-actions">
+              <button class="icon-btn js-like" data-count="1102" aria-pressed="false">♡ <span>1102</span></button>
+              <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classical">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=800&q=70" alt="维拉舞团在线成人形体塑形课，学员进行站姿与开肩训练" width="800" height="500" loading="lazy" decoding="async">
+            <span class="card-tag">古典舞</span>
+          </div>
+          <div class="card-body">
+            <h3>成人形体重塑与站姿矫正</h3>
+            <p>针对久坐人群的开肩、开胯与圆肩改善训练，配合古典舞手位练习，让日常体态在四周内看到明显变化。</p>
+            <div class="card-meta"><span>9课时</span><span>入门</span><span>录播</span></div>
+            <div class="card-actions">
+              <button class="icon-btn js-like" data-count="845" aria-pressed="false">♡ <span>845</span></button>
+              <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">该方向暂无在售课程，换一个标签看看，或预约直播试听获取开课通知。</p>
+    </div>
+  </section>
+
+  <!-- TEACHERS -->
+  <section id="teachers" class="teachers" aria-labelledby="teachersTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Faculty</span>
+        <h2 id="teachersTitle">维拉舞团在线的驻场导师</h2>
+        <p>维拉舞团在线坚持由现任舞团演员与考级评委共同授课，屏幕另一端不只是讲解动作，更会告诉你每个动作背后的发力逻辑与审美取向。</p>
+      </div>
+      <div class="teacher-grid">
+        <article class="teacher">
+          <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=300&q=70" alt="维拉舞团在线古典舞导师苏韵的头像照" width="300" height="300" loading="lazy" decoding="async">
+          <h3>苏韵</h3>
+          <p class="role">古典舞身韵 · 主教</p>
+          <p>舞团首席演员，十二年舞台经验，擅长把复杂的呼吸控制拆成可模仿的小步骤，她的线上舞蹈课留存率长居平台第一。</p>
+        </article>
+        <article class="teacher">
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=300&q=70" alt="维拉舞团在线民族舞导师林知夏的头像照" width="300" height="300" loading="lazy" decoding="async">
+          <h3>林知夏</h3>
+          <p class="role">民族舞 · 主教</p>
+          <p>长期参与民族舞采风与编排，擅长维吾尔族与蒙古族动律教学，课堂上重视节奏感的身体记忆训练。</p>
+        </article>
+        <article class="teacher">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=300&q=70" alt="维拉舞团在线现代舞导师陈未的头像照" width="300" height="300" loading="lazy" decoding="async">
+          <h3>陈未</h3>
+          <p class="role">现代舞即兴 · 主教</p>
+          <p>独立编舞者出身，关注身体在空间中的真实反应，带领学员从模仿走向创造，课程中常设置开放式即兴命题。</p>
+        </article>
+        <article class="teacher">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=70" alt="维拉舞团在线少儿课程导师白露的头像照" width="300" height="300" loading="lazy" decoding="async">
+          <h3>白露</h3>
+          <p class="role">少儿启蒙 · 主教</p>
+          <p>儿童舞蹈教育方向硕士，课程语言活泼，善于用游戏化方式建立孩子对节奏与空间的敏感度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Live Schedule</span>
+        <h2 id="scheduleTitle">本周维拉舞团在线直播排期</h2>
+        <p>直播课支持全程回看，错过时段也不必担心。报名直播间后，开课前六十分钟会通过站内信与短信提醒，课堂中可举手连麦获得实时纠正。</p>
+      </div>
+      <div class="schedule-wrap">
+        <table>
+          <caption>2026 年 12 月第 1 周 · 北京时间，直播结束后两小时生成回放</caption>
+          <thead>
+            <tr><th scope="col">日期</th><th scope="col">时段</th><th scope="col">课程</th><th scope="col">导师</th><th scope="col">状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>12月3日 周四</td><td>20:00—21:00</td><td>古典舞身韵 · 提沉与冲靠</td><td>苏韵</td><td><span class="badge-live">直播中</span></td></tr>
+            <tr><td>12月4日 周五</td><td>19:30—20:30</td><td>民族舞动律对比 · 蒙族与傣族</td><td>林知夏</td><td><span class="badge-reg">可预约</span></td></tr>
+            <tr><td>12月5日 周六</td><td>10:00—11:00</td><td>4—7岁少儿舞蹈启蒙</td><td>白露</td><td><span class="badge-reg">可预约</span></td></tr>
+            <tr><td>12月5日 周六</td><td>20:00—21:20</td><td>现代舞即兴 · 空间与重心</td><td>陈未</td><td><span class="badge-reg">可预约</span></td></tr>
+            <tr><td>12月6日 周日</td><td>15:00—16:10</td><td>中国舞考级组合精讲（四级）</td><td>苏韵</td><td><span class="badge-reg">可预约</span></td></tr>
+            <tr><td>12月6日 周日</td><td>20:00—21:00</td><td>成人形体重塑 · 开肩与圆肩改善</td><td>林知夏</td><td><span class="badge-reg">可预约</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Our Story</span>
+        <h2 id="storyTitle">从剧场到屏幕：维拉舞团在线的由来</h2>
+      </div>
+      <div class="story">
+        <div>
+          <p>维拉舞团成立于舞台之上，多年来以细腻的身体语言和扎实的作品积累了一批稳定的观众。许多观众在散场后会问同一个问题：如果我想学，应该从哪里开始？这个问题促成了维拉舞团在线的诞生——把原本只面向排练厅的教学，完整地搬到屏幕前。</p>
+          <p>线上教学和剧场演出面对的是完全不同的传播方式。我们把镜头语言重新设计了一遍：正面、侧面与俯拍三个机位同时呈现，动作细节不会被角度遮住；每个组合都配有慢速分解与常见错误对照；导师在课前给出练习清单，课后邀请学员上传视频获得逐句点评。</p>
+          <ul>
+            <li>课程内容由舞团现任演员与考级评委共同审定，版本每学期更新一次。</li>
+            <li>单节课时控制在 45 至 80 分钟，兼顾练习强度与上班族的体力节奏。</li>
+            <li>所有录播课程支持倍速与章节跳转，练习时可以反复回看同一个分解动作。</li>
+            <li>每周开放两次免费公开课，非会员也能体验维拉舞团在线的完整课堂流程。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1540324155974-7523202daa3f?auto=format&fit=crop&w=900&q=70" alt="维拉舞团在线的排练厅内，舞团演员在镜子前进行组合排练" width="900" height="680" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Learning Path</span>
+        <h2 id="guideTitle">第一次上维拉舞团在线，怎么开始</h2>
+        <p>不必先解决"我适不适合跳舞"这个问题。按照下面四步走完，你大概率会在第二周就找到属于自己的练习节奏。</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step">
+          <b>01</b>
+          <h3>做一次体态自测</h3>
+          <p>进入个人中心填写三分钟体态问卷，系统会给出肩颈、髋部与核心的薄弱点，并推荐对应的入门课程组合。</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <h3>预约一节公开直播</h3>
+          <p>每周二与周六开放免费公开课，先用一次真实课堂判断课程强度是否合适，再决定是否购买完整课程。</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <h3>准备两平米练习区</h3>
+          <p>一张瑜伽垫、一面镜子或手机支架即可。导师会在第一节课讲清家中练习的安全要点与身体预热流程。</p>
+        </div>
+        <div class="step">
+          <b>04</b>
+          <h3>提交作业获得点评</h3>
+          <p>每门课设有三次作业提交入口，导师在直播中逐条反馈，帮助你判断动作是否真正到位，而不是看着像。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于维拉舞团在线的常见问题</h2>
+        <p>下面整理了新学员咨询最多的疑问，点击问题即可展开详细回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础能上维拉舞团在线的课程吗？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>可以。平台把入门课程单独成体系，古典舞身韵基础、成人形体重塑与民族舞基本动律都不要求任何舞蹈前史。建议先从每周一次的录播入门课开始，配合公开直播建立信心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直播课错过了怎么办？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>每场直播结束后两小时内生成高清回放，回放保留至课程周期结束。回放同样支持章节跳转与倍速播放，便于反复练习某个分解动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在家练习需要多大空间？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>约两平米的空地即可完成基础课程，跳跃类组合需要三平米左右。建议地面铺设瑜伽垫，避开家具边角，练习前预留约五分钟的关节活动时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">少儿课程家长可以陪练吗？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>非常鼓励。少儿启蒙课程每节末尾都设置了亲子环节，家长陪练既能保证安全，也能帮助孩子把课堂内容带回日常。家长无需具备舞蹈基础。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课程是否支持多次购买与退款？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>录播课程购买后长期有效，直播班同样提供完整回放。首次购买任一课程后十四天内，若完成课时不超过两节，可申请全额退款，具体规则以课程详情页说明为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE / SEARCH -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="subscribe">
+        <span class="sec-tag" style="color:#ffd0c2">Try For Free</span>
+        <h2 id="subTitle">预约免费试听，获取维拉舞团在线开课提醒</h2>
+        <p>填写手机号或邮箱，我们会把最近一场适合你的公开课信息发送过来。也可以直接搜索想学的舞种关键词，系统会即时匹配对应课程。</p>
+        <form class="search-form" id="searchForm" role="search" aria-label="搜索维拉舞团在线课程">
+          <label class="sr-only" for="q">输入舞种或课程名称</label>
+          <input id="q" name="q" type="search" placeholder="试试输入：古典舞、少儿、考级…" autocomplete="off">
+          <button type="submit">搜索课程</button>
+        </form>
+        <div class="search-result" id="searchResult" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">维</span>维拉舞团在线</div>
+        <p>维拉舞团在线是维拉舞团的官方线上舞蹈教学平台，提供古典舞、民族舞、现代舞、少儿启蒙与中国舞考级课程，让线上舞蹈课成为可以长期坚持的日常。</p>
+        <p>服务时间：周一至周日 09:00—21:30</p>
+      </div>
+      <div>
+        <h4>课程方向</h4>
+        <ul>
+          <li><a href="#courses">古典舞身韵</a></li>
+          <li><a href="#courses">中国民族舞</a></li>
+          <li><a href="#courses">现代舞即兴</a></li>
+          <li><a href="#courses">少儿舞蹈启蒙</a></li>
+          <li><a href="#courses">中国舞考级</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>平台服务</h4>
+        <ul>
+          <li><a href="#schedule">直播排期查询</a></li>
+          <li><a href="#guide">新手学习路径</a></li>
+          <li><a href="#teachers">导师团队介绍</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li>微信公众号：维拉舞团在线</li>
+          <li>视频号直播：维拉舞团在线</li>
+          <li>邮箱：hello@veladance-online.cn</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 维拉舞团在线 · 线上舞蹈课程与直播教学平台 · 本页内容仅用于课程信息展示</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* -------- 移动端导航折叠 -------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* -------- Toast -------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* -------- 课程标签筛选 -------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#courseGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.dataset.filter);
+      toast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  /* -------- 点赞 & 收藏 -------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (n + 1) : n;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '课程已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* -------- FAQ 折叠 -------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* -------- 搜索前端过滤 -------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('q');
+  var searchResult = document.getElementById('searchResult');
+
+  var keywordsMap = [
+    {keys:['古典','身韵','形体','成人'], cat:'classical', label:'古典舞方向'},
+    {keys:['民族','傣族','蒙族','维吾尔'], cat:'folk', label:'民族舞方向'},
+    {keys:['现代','即兴','编舞'], cat:'modern', label:'现代舞方向'},
+    {keys:['少儿','儿童','启蒙','孩子'], cat:'kids', label:'少儿启蒙方向'},
+    {keys:['考级','四级','组合'], cat:'exam', label:'考级专项方向'}
+  ];
+
+  function doSearch(){
+    var term = searchInput.value.trim();
+    if(!term){
+      searchResult.textContent = '请输入舞种、课程名称或适合人群，例如"古典舞"或"少儿"。';
+      applyFilter('all');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+      return;
+    }
+    var hit = null;
+    for(var i = 0; i < keywordsMap.length; i++){
+      var item = keywordsMap[i];
+      if(item.keys.some(function(k){ return term.indexOf(k) > -1; })){
+        hit = item; break;
+      }
+    }
+    if(hit){
+      applyFilter(hit.cat);
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === hit.cat ? 'true' : 'false'); });
+      searchResult.textContent = '已为你定位到「' + hit.label + '」，共匹配 ' + document.querySelectorAll('#courseGrid .card:not([style*="none"])').length + ' 门课程。';
+      document.getElementById('courses').scrollIntoView({behavior:'smooth'});
+    }else{
+      // 按标题文本匹配
+      var visible = 0;
+      cards.forEach(function(card){
+        var title = card.querySelector('h3').textContent;
+        var desc = card.querySelector('p').textContent;
+        var match = (title + desc).indexOf(term) > -1;
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+      searchResult.textContent = visible > 0
+        ? '找到 ' + visible + ' 门与「' + term + '」相关的课程，已滚动至课程列表。'
+        : '暂未找到与「' + term + '」直接相关的课程，建议预约免费公开课或换关键词试试。';
+      document.getElementById('courses').scrollIntoView({behavior:'smooth'});
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch();
+  });
+
+  /* -------- 回到顶部 -------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* -------- 导航高亮 -------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "维拉舞团在线",
+      "alternateName": "维拉舞团线上舞蹈课程",
+      "description": "维拉舞团官方线上舞蹈教学平台，提供古典舞、民族舞、现代舞、少儿启蒙与中国舞考级在线课程。",
+      "sameAs": [],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@veladance-online.cn",
+        "contactType": "customer service",
+        "availableLanguage": ["zh-CN"]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "维拉舞团在线",
+      "url": "https://www.veladance-online.cn/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "#organization"},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.veladance-online.cn/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "零基础能上维拉舞团在线的课程吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以。平台设有入门课程体系，古典舞身韵基础、成人形体重塑与民族舞基本动律均不要求任何舞蹈前史。"}
+        },
+        {
+          "@type": "Question",
+          "name": "直播课错过了怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "每场直播结束后两小时内生成高清回放，回放保留至课程周期结束，支持章节跳转与倍速播放。"}
+        },
+        {
+          "@type": "Question",
+          "name": "在家练习需要多大空间？",
+          "acceptedAnswer": {"@type": "Answer", "text": "约两平米空地即可完成基础课程，跳跃类组合需要三平米左右，建议铺设瑜伽垫并清理周边障碍。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
